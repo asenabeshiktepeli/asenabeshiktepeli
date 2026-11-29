@@ -41,6 +41,7 @@ Built with fictional data to show how I work:
 - [Customer Support Response Library](https://docs.google.com/document/d/1xYm1fliueMGKPDli2UzKeNNLda1rVmu8jLQrLuVwvgo/edit?usp=sharing): 10 reply templates with escalation rules
 - [AI-Assisted Reply Drafting](https://docs.google.com/document/d/1uEHgSsQIdq1cHJ-TXXhwg54oFaYkwxCzJ63wrU6IX64/edit?usp=sharing): how I check every AI draft against store policy before it is sent
 - [Support Quality Lab](https://asenabeshiktepeli.github.io/support-quality-lab/?ref=github-readme): how I check customer support replies for quality
+- [E-commerce Support Skills](https://github.com/asenabeshiktepeli/ecommerce-support-skills): three Claude agent skills for refund replies, order-status replies and order CSV cleanup
 - [Customer Request Automation (n8n)](https://asenabeshiktepeli.github.io/?ref=github-readme#work): form to Asana task, Google Calendar follow-up and Google Sheets log, with a 1-minute demo video
 - Help desk practice in HubSpot and Jira Service Management: ticket pipelines, SLA goals, internal notes vs. customer replies
 
