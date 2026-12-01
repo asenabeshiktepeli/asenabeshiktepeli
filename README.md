@@ -36,6 +36,7 @@ Nearly 8 years in sales and after-sales support. Now building remote-ready e-com
 ## Sample projects
 Built with fictional data to show how I work:
 - [Data Cleanup Demo](https://asenabeshiktepeli.github.io/cleanup-demo/?ref=github-readme): a live demo that cleans a messy order list in your browser
+- [Order List Cleanup (Python + OpenRefine)](https://github.com/asenabeshiktepeli/order-cleanup-sample): a messy order list cleaned with pandas and OpenRefine. 339 changes logged, 27 unclear items flagged for a person instead of guessed. [Demo video (45 s)](https://youtu.be/8FqRMFTVAq8)
 - [Data Cleanup Before/After](https://docs.google.com/spreadsheets/d/15lbhsX5VS6nrGrRYlrYHuI1Cgy2hru-fDLFgh4He9sY/preview): a messy export cleaned with reusable formulas
 - [Order Tracking Sheet](https://docs.google.com/spreadsheets/d/1qmdii_crHkBCz38AoZM4wB0z7KvREubd9FTeGDE5Ieg/preview): live dashboard and daily follow-up list
 - [Customer Support Response Library](https://docs.google.com/document/d/1xYm1fliueMGKPDli2UzKeNNLda1rVmu8jLQrLuVwvgo/edit?usp=sharing): 10 reply templates with escalation rules
