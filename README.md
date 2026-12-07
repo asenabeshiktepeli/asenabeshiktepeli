@@ -1,4 +1,4 @@
-# Hi, I'm Asena 👋
+﻿# Hi, I'm Asena 👋
 
 **E-commerce Virtual Assistant & Customer Support** · Kyrenia, Cyprus (EET, UTC+2) · Available for remote work
 
@@ -45,6 +45,11 @@ Built with fictional data to show how I work:
 - [E-commerce Support Skills](https://github.com/asenabeshiktepeli/ecommerce-support-skills): three Claude agent skills for refund replies, order-status replies and order CSV cleanup
 - [Customer Request Automation (n8n)](https://asenabeshiktepeli.github.io/?ref=github-readme#work): form to Asana task, Google Calendar follow-up and Google Sheets log, with a 1-minute demo video
 - Help desk practice in HubSpot and Jira Service Management: ticket pipelines, SLA goals, internal notes vs. customer replies
+
+## Data & analytics
+- [GitHub Data Stack](https://github.com/asenabeshiktepeli/github-data-stack): a dbt + DuckDB pipeline (bronze/silver/gold) on my own GitHub data, with 26 data tests, contracts and CI on every push
+- [Support Copilot](https://github.com/asenabeshiktepeli/support-copilot): support email classification baselines, SLA reports and a rubric for rating AI-drafted replies (simulated data)
+- Google Advanced Data Analytics projects: [capstone](https://github.com/asenabeshiktepeli/google-ada-capstone-project) and more in [my repositories](https://github.com/asenabeshiktepeli?tab=repositories&q=topic%3Adata-analysis)
 
 ## Tools
 Logo Tiger 3 · Excel · Google Workspace · Trello · Asana · Notion · Slack · Zoom · n8n · Python (pandas) · SQLite · Git
