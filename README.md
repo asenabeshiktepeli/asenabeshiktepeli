@@ -21,6 +21,7 @@ Nearly 8 years in sales and after-sales support. Now building remote-ready e-com
 
 ## Find me
 🌐 **Portfolio:** [asenabeshiktepeli.github.io](https://asenabeshiktepeli.github.io/?ref=github-readme)
+📊 **Data work:** [asenabeshiktepeli.github.io/data](https://asenabeshiktepeli.github.io/data/?ref=github-readme)
 🪪 **Digital card:** [asenabeshiktepeli.github.io/card](https://asenabeshiktepeli.github.io/card/?ref=github-readme)
 📄 **CV:** [Download PDF](https://asenabeshiktepeli.github.io/static/cv/Asena_Beshiktepeli_CV.pdf)
 ✉️ **Email:** [asenabeshiktepeli@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=asenabeshiktepeli@gmail.com)
@@ -37,19 +38,17 @@ Nearly 8 years in sales and after-sales support. Now building remote-ready e-com
 Built with fictional data to show how I work:
 - [Data Cleanup Demo](https://asenabeshiktepeli.github.io/cleanup-demo/?ref=github-readme): a live demo that cleans a messy order list in your browser
 - [Order List Cleanup (Python + OpenRefine)](https://github.com/asenabeshiktepeli/order-cleanup-sample): a messy order list cleaned with pandas and OpenRefine. 339 changes logged, 27 unclear items flagged for a person instead of guessed. [Demo video (45 s)](https://youtu.be/8FqRMFTVAq8)
-- [Data Cleanup Before/After](https://docs.google.com/spreadsheets/d/15lbhsX5VS6nrGrRYlrYHuI1Cgy2hru-fDLFgh4He9sY/preview): a messy export cleaned with reusable formulas
-- [Order Tracking Sheet](https://docs.google.com/spreadsheets/d/1qmdii_crHkBCz38AoZM4wB0z7KvREubd9FTeGDE5Ieg/preview): live dashboard and daily follow-up list
-- [Customer Support Response Library](https://docs.google.com/document/d/1xYm1fliueMGKPDli2UzKeNNLda1rVmu8jLQrLuVwvgo/edit?usp=sharing): 10 reply templates with escalation rules
-- [AI-Assisted Reply Drafting](https://docs.google.com/document/d/1uEHgSsQIdq1cHJ-TXXhwg54oFaYkwxCzJ63wrU6IX64/edit?usp=sharing): how I check every AI draft against store policy before it is sent
 - [Support Quality Lab](https://asenabeshiktepeli.github.io/support-quality-lab/?ref=github-readme): how I check customer support replies for quality
 - [E-commerce Support Skills](https://github.com/asenabeshiktepeli/ecommerce-support-skills): three Claude agent skills for refund replies, order-status replies and order CSV cleanup
 - [Customer Request Automation (n8n)](https://asenabeshiktepeli.github.io/?ref=github-readme#work): form to Asana task, Google Calendar follow-up and Google Sheets log, with a 1-minute demo video
-- Help desk practice in HubSpot and Jira Service Management: ticket pipelines, SLA goals, internal notes vs. customer replies
+
+More samples (order tracking sheet, reply library, AI reply drafting, HubSpot and Jira practice) are on my [portfolio](https://asenabeshiktepeli.github.io/?ref=github-readme#work).
 
 ## Data & analytics
 - [GitHub Data Stack](https://github.com/asenabeshiktepeli/github-data-stack): a dbt + DuckDB pipeline (bronze/silver/gold) on my own GitHub data, with 26 data tests, contracts and CI on every push
 - [Support Copilot](https://github.com/asenabeshiktepeli/support-copilot): support email classification baselines, SLA reports and a rubric for rating AI-drafted replies (simulated data)
 - [ML practice, three datasets](https://github.com/asenabeshiktepeli/ml-practice-three-datasets): executed notebooks on Google Advanced Data Analytics lab data (regression and classification), with honest summaries; and more in [my repositories](https://github.com/asenabeshiktepeli?tab=repositories&q=topic%3Adata-analysis)
+- [Tableau dashboards](https://public.tableau.com/app/profile/asena.beshiktepeli/vizzes): eight published dashboards and stories (HR, taxi, bike rental, lightning data)
 
 ## Tools
 Logo Tiger 3 · Excel · Google Workspace · Trello · Asana · Notion · Slack · Zoom · n8n · Python (pandas) · SQLite · Git
