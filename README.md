@@ -1,4 +1,4 @@
-﻿# Hi, I'm Asena 👋
+# Hi, I'm Asena 👋
 
 **E-commerce Virtual Assistant & Customer Support** · Kyrenia, Cyprus (EET, UTC+2) · Available for remote work
 
@@ -49,7 +49,7 @@ Built with fictional data to show how I work:
 ## Data & analytics
 - [GitHub Data Stack](https://github.com/asenabeshiktepeli/github-data-stack): a dbt + DuckDB pipeline (bronze/silver/gold) on my own GitHub data, with 26 data tests, contracts and CI on every push
 - [Support Copilot](https://github.com/asenabeshiktepeli/support-copilot): support email classification baselines, SLA reports and a rubric for rating AI-drafted replies (simulated data)
-- Google Advanced Data Analytics projects: [capstone](https://github.com/asenabeshiktepeli/google-ada-capstone-project) and more in [my repositories](https://github.com/asenabeshiktepeli?tab=repositories&q=topic%3Adata-analysis)
+- [ML practice, three datasets](https://github.com/asenabeshiktepeli/ml-practice-three-datasets): executed notebooks on Google Advanced Data Analytics lab data (regression and classification), with honest summaries; and more in [my repositories](https://github.com/asenabeshiktepeli?tab=repositories&q=topic%3Adata-analysis)
 
 ## Tools
 Logo Tiger 3 · Excel · Google Workspace · Trello · Asana · Notion · Slack · Zoom · n8n · Python (pandas) · SQLite · Git
